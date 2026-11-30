@@ -1,4 +1,4 @@
-# 🔍 Network Traffic Investigations (PCAP Analysis)
+# Network Traffic Investigations (PCAP Analysis)
 
 Hands-on network forensics write-ups from analyzing real malware traffic captures with **Wireshark**.
 Each investigation is written as a SOC-style incident report: what happened, who was infected,
@@ -9,12 +9,12 @@ indicators of compromise (IOCs), and a timeline of events.
 
 ---
 
-## 🎯 Goals
+## Goals
 - Build practical skills in network traffic analysis and incident triage
 - Practice identifying infected hosts, malicious domains/IPs, and malware behavior
 - Write clear, professional incident reports like a Tier 1 SOC analyst
 
-## 🛠️ Tools Used
+## Tools Used
 | Tool | Purpose |
 |------|---------|
 | Wireshark | Packet capture analysis |
@@ -23,25 +23,25 @@ indicators of compromise (IOCs), and a timeline of events.
 | MITRE ATT&CK | Mapping observed behavior to attacker techniques |
 | Linux VM (Ubuntu) | Isolated analysis environment |
 
-## 📂 Investigations
+## Investigations
 | # | Date of Traffic | Title | Malware / Activity | Report |
 |---|-----------------|-------|--------------------|--------|
-| 01 | YYYY-MM-DD | _Your first exercise title_ | _e.g., info-stealer_ | [Report](investigations/01-example-name/report.md) |
+| 01 | 2026-11-30 | Crossing the Line (YOUnit 42 quiz) - guided walkthrough | RedLine Stealer | [Report](investigations/01-redline-stealer/report.md) |
 | 02 | | | | |
 | 03 | | | | |
 
-## 🧠 Skills Demonstrated
+## Skills Demonstrated
 - Packet analysis (HTTP, HTTPS/TLS, DNS, DHCP, NBNS, Kerberos, SMB)
 - Host identification (IP, MAC, hostname, user account)
 - IOC extraction and threat intelligence enrichment
 - Incident timeline reconstruction
 - Technical writing and reporting
 
-## 📘 Resources
+## Resources
 - Traffic source: [Malware-Traffic-Analysis.net](https://www.malware-traffic-analysis.net/) by Brad Duncan
 - [My Wireshark filter cheat sheet](guides/wireshark-cheatsheet.md)
 
-## ⚠️ Safety Note
+## Safety Note
 PCAP files in these exercises contain real malware traffic. They are **not** included in this repo.
 All analysis was done in an isolated virtual machine. IOCs are "defanged" (e.g., `hxxp://bad[.]com`)
 so they can't be clicked accidentally.
