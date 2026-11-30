@@ -1,7 +1,4 @@
-# Investigation (Practice): RedLine Stealer Infection
-
-> **Worked example.** This report was written as a guided practice walkthrough to show the structure of a
-> finished investigation. It is not part of the published portfolio.
+# Investigation: RedLine Stealer Infection
 
 **Date analyzed:** 2026-11-29
 **Traffic date:** 2023-07-10
