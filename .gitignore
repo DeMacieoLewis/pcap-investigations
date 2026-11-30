@@ -1,0 +1,9 @@
+# Never commit malware traffic or extracted files
+*.pcap
+*.pcapng
+*.cap
+*.zip
+*.exe
+*.dll
+*.bin
+exported-objects/
